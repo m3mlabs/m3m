@@ -6,7 +6,7 @@ Report the standing of the store in four sections, and a fifth on mainline, writ
 
 `proposed` lists the live mems nothing has ratified.
 
-`unsettled endpoints` lists the endpoints of live mems that resolved to no span, or at another path, one row per mem: a write settles an endpoint for one mem, so an endpoint two of them share is a row under each.
+`unsettled endpoints` lists the endpoints of live mems whose lines were not found, could not be placed, or stand at another path, one row per mem: a write settles an endpoint for one mem, so an endpoint two of them share is a row under each.
 
 `confirmed with drift` lists the ratified mems whose content has moved since, and names the report that prints where each side stands now and the difference on each side that drifted: `m3m review` over the range, or `m3m drift --all` over what this checkout or folder covers.
 
@@ -26,7 +26,7 @@ m3m status [OPTIONS] [RANGE]
 
 ## Options
 
-- `--check`: Exit 3 when an endpoint in `unsettled endpoints` resolved to no span at all — broken, missing, ambiguous, or unreadable. An endpoint that resolved at another path is reported and passes: its content is where it was, and `m3m update` settles the address
+- `--check`: Exit 3 when the lines of an endpoint in `unsettled endpoints` were not found or could not be placed — broken, missing, ambiguous, or unreadable. An endpoint that resolved at another path is reported and passes: its content is where it was, and `m3m update` settles the address
 - `--json`: Render the result as JSON rather than text
 - `--max-rows <N|all>`: Rows a list prints before it truncates; `all` prints every row.
 

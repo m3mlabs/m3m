@@ -44,7 +44,7 @@ A changed selection raises the mem for inspection. A hook can surface it, or you
 - If the relationship ended, use `m3m retire <id> --expect <token>`. Retirement keeps the history. Register a new mem if the relationship later returns.
 - If the evidence is unavailable or the decision belongs to someone else, leave the mem open and say what would resolve it.
 
-Take `--expect` from the row you inspected. If a guarded write refuses because the content or mem moved, read it again before deciding. The answer table in `m3m --help` and the MCP server instructions gives the exact write for each case.
+Take `--expect` from the row you inspected, and on the main branch commit the edit before the write. If a guarded write refuses because the content or mem moved, read it again before deciding. The answer table in `m3m --help` and the MCP server instructions gives the exact write for each case.
 
 ## Confirm a mem independently
 

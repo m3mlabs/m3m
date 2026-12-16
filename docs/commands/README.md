@@ -12,7 +12,7 @@ m3m [OPTIONS] <COMMAND>
 
 - [`mcp`](mcp.md): Serve mem tools over MCP on standard input and output
 - [`init`](init.md): Bind this clone to the workspace NAME, make a store a replica of the log of the token's workspace on the shared service at URL, or mark this folder
-- [`login`](login.md): Connect this machine to your workspace's log on a shared service through a browser, with no token to copy
+- [`login`](login.md): Connect this machine to your workspace through a browser, with no token to copy
 - [`sync`](sync.md): Ask the outcome of this replica's writes that await one, then pull its log from the shared service, and print the position it reached
 - [`lookup`](lookup.md): Return mems whose span lies in a selection: a file, a Linear field or its `https://linear.app/` link, a GitHub body or its `https://github.com/` link, or a range of the lines of one of them
 - [`link`](link.md): Register a mem on one selection or more, up to eight
@@ -28,7 +28,7 @@ m3m [OPTIONS] <COMMAND>
 - [`report`](report.md): Record a problem with `m3m`, a defect or work it cost: what you ran, what `m3m` did, and what you expected, for a reader without your transcript. `m3m report list` prints every entry, and `m3m report export` prints the entries you select for sharing
 - [`usage`](usage.md): Read the usage records: one per `m3m` invocation, with what ran, how it ended, how long it took, and what recorded it. Changes no mem
 - [`hook`](hook.md): Install the commit hook in this repository, and run the hooks that ship inside `m3m`. Changes no mem
-- [`doctor`](doctor.md): Check that this `m3m` works in this repository: the `m3m` on `PATH`, Git, the commit hook, the plugin in Claude Code, Codex, and Cursor, the Linear key, and the GitHub token. Writes nothing, and exits 3 when a check fails. In a marked folder, skips Git and the commit hook
+- [`doctor`](doctor.md): Check that this `m3m` works in this repository: the `m3m` on `PATH`, Git, the commit hook, the plugin in Claude Code, Codex, and Cursor, the Linear key, the GitHub token, and the workspace. Writes nothing, and exits 3 when a check fails. In a marked folder, skips Git and the commit hook
 - [`setup`](setup.md): Set up one or more harnesses for this repository or marked folder
 
 ## Options
