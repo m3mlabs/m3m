@@ -1,0 +1,134 @@
+m3m Software Licence. Version 1, 16 December 2026.
+
+This licence is a contract between you and m3m Labs ("we", "us"). It covers
+the m3m program as we release it: the binaries, the installers, and the other
+files of a release (the "software"). By downloading, installing or running the
+software you accept this licence. If you use the software for an organization,
+you accept for that organization and confirm that you may.
+
+1. What you may do
+
+You may install and run the software, free of charge, on machines that you or
+your organization control. These include build servers and machines where
+software agents work for you.
+
+You may use the software, together with m3m Cloud, for your own work, for your
+organization's work, and for your customers' work through a product or service
+of yours. Commercial work is included.
+
+You may copy the software, or any of its files, and give unmodified copies to
+others. You may include unmodified copies in a product or service of your own,
+whether or not you charge for it. Each copy must come with this licence and
+with the NOTICE and THIRD-PARTY-NOTICES.txt files of its release, and whoever
+receives a copy uses it under this licence.
+
+2. What needs our written agreement
+
+Without a written agreement signed by us, you may not:
+
+- change the software, or make another work from it;
+- sell, rent or lease the software by itself, or pass it on under other terms
+  than these;
+- sync the software's records through a server or service other than m3m
+  Cloud. Keeping copies and backups on machines and storage you control is
+  allowed;
+- decompile, disassemble or reverse engineer the software, except where the
+  law gives you that right whatever a contract says;
+- remove or change a copyright, licence or attribution notice in the software;
+- work around a limit, a sign-in or another control in the software or in m3m
+  Cloud;
+- present your product or service as m3m, or as made or endorsed by m3m Labs.
+
+To ask for an agreement, write to admin@m3mlabs.com.
+
+3. Other parts
+
+The files of the m3m plugin carry their own licence, the Apache License 2.0,
+in the LICENSE file of the plugin's folder. That folder is plugins/m3m in the
+repository and plugin in a release archive. The repository's .claude-plugin
+folder is under the same licence. That licence, not this one, covers those
+files.
+
+The software includes components written by others. The
+THIRD-PARTY-NOTICES.txt file of each release lists them and their licences.
+Those licences cover those components. Where one of them gives you a right
+this licence does not, that right stands for that component. Keep the notices
+with every copy you make.
+
+4. Ownership
+
+The software is licensed, not sold. We and our licensors keep every right this
+licence does not grant. This licence gives you no right to the names m3m and
+m3m Labs or to our logos, other than to say that you use the software.
+
+What you record with the software stays yours. If you send us ideas or
+suggestions about the software, we may use them freely and owe you nothing for
+them.
+
+5. m3m Cloud
+
+The m3m Cloud Terms of Service and Privacy Policy at m3mlabs.com cover your
+use of m3m Cloud. This licence covers only the software.
+
+6. Versions and updates
+
+Each release comes with the licence that covers it. A later release may come
+with different terms. We do not have to release updates, fix defects or give
+support. An old release may stop working with m3m Cloud.
+
+7. Ending
+
+You can end this licence at any time by deleting every copy of the software
+you hold. It ends if you break it and do not fix the breach within 30 days
+after we tell you of it. We may also end it with 30 days' notice, sent to your
+m3m Cloud account's email address or posted on m3mlabs.com. A person who
+received a copy from you keeps their own licence.
+
+When the licence ends, stop using the software and delete your copies.
+Sections 4 and 8 to 11 continue.
+
+8. No warranty
+
+THE SOFTWARE IS A BETA, PROVIDED "AS IS". TO THE EXTENT THE LAW ALLOWS, WE
+DISCLAIM EVERY WARRANTY, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+Agents and people write what the software records, and we do not check it.
+Rely on it at your own judgment.
+
+9. Limitation of liability
+
+TO THE EXTENT THE LAW ALLOWS, NEITHER PARTY IS LIABLE FOR INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS,
+REVENUE, OR DATA, HOWEVER CAUSED.
+
+TO THE EXTENT THE LAW ALLOWS, OUR TOTAL LIABILITY FOR ALL CLAIMS ABOUT THE
+SOFTWARE IS LIMITED TO THE GREATER OF THE AMOUNT YOU PAID US FOR IT IN THE 12
+MONTHS BEFORE THE CLAIM AND US$100. This limit and the limit in the m3m Cloud
+Terms of Service are one limit, not two.
+
+These limits do not apply to liability that the law does not let a contract
+limit, such as for fraud or intent, or for death or personal injury caused by
+negligence.
+
+10. Governing law and disputes
+
+The laws of the place where m3m Labs is based govern this licence, and its
+courts have exclusive jurisdiction, unless the law where you live gives you,
+as a consumer, other rights.
+
+11. General
+
+- This licence is the whole agreement about the software. If you have a
+  written agreement signed by us, it applies too, and wins where the two
+  differ.
+- You follow the export-control and sanctions laws that apply to you.
+- You may not transfer this licence. We may transfer it to a company that
+  takes over m3m.
+- If a court finds part of this licence unenforceable, the rest stays in
+  force.
+- Our not enforcing a term does not waive it.
+
+12. Contact
+
+Write to m3m Labs at admin@m3mlabs.com.

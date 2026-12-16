@@ -1,0 +1,55 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking m3m mems",
+            "command": "command -v m3m >/dev/null 2>&1 && M3M_PLUGIN_ROOT=\"${CLAUDE_PLUGIN_ROOT}\" m3m hook read --harness claude-code || true",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Resetting m3m read state",
+            "command": "command -v m3m >/dev/null 2>&1 && m3m hook read --harness claude-code --reset || true"
+          }
+        ]
+      },
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Loading m3m instructions",
+            "command": "command -v m3m >/dev/null 2>&1 && cat \"${CLAUDE_PLUGIN_ROOT}\"/context.md || true"
+          },
+          {
+            "type": "command",
+            "statusMessage": "Checking m3m status",
+            "command": "command -v m3m >/dev/null 2>&1 && M3M_PLUGIN_ROOT=\"${CLAUDE_PLUGIN_ROOT}\" m3m hook session-start --harness claude-code || true",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Loading m3m subagent instructions",
+            "command": "command -v m3m >/dev/null 2>&1 && cat \"${CLAUDE_PLUGIN_ROOT}\"/context.json || true"
+          }
+        ]
+      }
+    ]
+  }
+}

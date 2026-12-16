@@ -1,0 +1,5 @@
+{
+  "service": "https://sync.m3mlabs.com",
+  "log": "m3mlabs-m3m",
+  "repository": "github.com/m3mlabs/m3m"
+}

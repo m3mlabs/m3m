@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "command -v m3m >/dev/null 2>&1 && cat \"${CURSOR_PLUGIN_ROOT}\"/context.cursor.json || true"
+      },
+      {
+        "command": "command -v m3m >/dev/null 2>&1 && M3M_PLUGIN_ROOT=\"${CURSOR_PLUGIN_ROOT}\" m3m hook session-start --harness cursor || true",
+        "timeout": 30
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "command -v m3m >/dev/null 2>&1 && M3M_PLUGIN_ROOT=\"${CURSOR_PLUGIN_ROOT}\" m3m hook read --harness cursor || true",
+        "timeout": 30
+      }
+    ],
+    "preCompact": [
+      {
+        "command": "command -v m3m >/dev/null 2>&1 && m3m hook read --harness cursor --reset || true"
+      }
+    ]
+  }
+}
