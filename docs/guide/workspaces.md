@@ -1,39 +1,35 @@
-# More than one workspace
+# Workspaces
 
-With one workspace, every project on your machine uses it. Once you join a second, tell each project which one is its own.
+A workspace holds your team's mems on m3m Cloud, shared by every machine signed in to it. In [more than one workspace](more-workspaces.md)? Choose one for each project.
 
-## Join another workspace
+## Sources
 
-In a project that belongs to it, run:
+<!-- figure: sources -->
 
-```sh
-m3m login
-```
+A mem links content where it already lives: code in Git, documents and spreadsheets in a [folder](folders.md), and [issues](issues.md) in GitHub and Linear. That content stays where it is, and m3m reads it on your machine, with your own access.
 
-Choose the workspace on the page that opens. This project now uses it.
+Your workspace keeps each mem's reason and a copy of the lines it links. The copy is how m3m notices change. When someone edits those lines, m3m compares them with the copy, flags the mem and shows you what changed. You then keep the mem, restate it or retire it, as [When a mem may be stale](stale.md) shows.
 
-In each project that uses your first workspace, run this once. Until you do, `m3m` there only lists the names to choose from, and your agent sees no reasons:
+## Roles
 
-```sh
-m3m init --workspace <name>
-```
+<!-- figure: roles -->
 
-In a [folder outside Git](folders.md), neither command chooses. Set `M3M_WORKSPACE=<name>` where you start your agent.
+Each member has a role, and each machine's token carries it. A Reader reads every mem. A Contributor also records on their own branches, and a Maintainer also records on main and lands branches. A machine's token can take a lower role than yours, never a higher one. In a private workspace, its owners are Maintainers who also invite people and change their roles.
 
-## Public repositories
+A role decides what you can do in the workspace, not in the places its mems link. Every member reads every mem with its copy of the lines, even from a repository, folder or issue they can't open themselves, so link only what everyone in the workspace may read. m3m checks a mem against the lines as they are now only where you can open them.
 
-Where a repository's memory is public, you read it without signing in. To record in it, run `m3m login` once in a clone.
+## Public and private
 
-Anyone can then read your mems and the lines they're on, even before you push them.
+A private workspace is for your team. A public one is the memory of a public repository on GitHub.
 
-## Forks
+|                                 | Private                         | Public                                           |
+| ------------------------------- | ------------------------------- | ------------------------------------------------ |
+| Who joins                       | People an owner invites         | Anyone who can push to its repository            |
+| Who reads                       | Its members                     | Anyone, with no account                          |
+| Who records on main             | Maintainers                     | Its members                                      |
+| Who records on their own branch | Contributors and Maintainers    | Anyone signed in                                 |
+| Mems link                       | Any repository, folder or issue | Only its repository's committed files and issues |
 
-If `origin` is your fork, name the remote of the project itself, such as `upstream`, before you record anything:
+A mem recorded on a branch stays with that branch until a Maintainer lands it on main.
 
-```sh
-git config m3m.remote upstream
-```
-
-## CI
-
-Create a token on your workspace's [Tokens page](https://m3mlabs.com/dashboard/tokens), and run the line it gives you.
+You choose when you create a workspace, and it can't change afterwards. A public workspace's home page gives you a `.m3m.json` to commit, so every clone finds it. If its repository turns private, the workspace closes.

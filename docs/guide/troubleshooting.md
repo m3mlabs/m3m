@@ -34,9 +34,14 @@ Allow it in System Settings → Privacy & Security, then run it again.
 
 ## Update
 
-1. Quit your agents, and [run the install command](setup.md#1-install) again.
-2. Run `m3m setup` in each project.
-3. Start your agents again. In Codex, trust the hooks again if it asks.
+When your service runs a newer release, your agent can tell you at session start. You can also see the instructions in your terminal once a day for each new release, or any time with `m3m doctor`. You choose when to update.
+
+1. Quit your agents.
+2. In your own terminal, [run the install command](setup.md#1-install) again for the latest release. If you installed with Homebrew, run `brew upgrade m3m`. For npm, run `npm update -g m3m`.
+3. Run `m3m setup` in each project.
+4. Start your agents again. In Codex, trust the hooks again if it asks.
+
+To turn off notices, set `M3M_UPDATE=off` or put the word `off` in a file named `update` beside `credentials.env`.
 
 ## Report a problem
 

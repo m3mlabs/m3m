@@ -34,7 +34,7 @@ m3m
 
 It signs you in through your browser, then asks which agents to connect.
 
-You sign in once on each machine, not for each project. In your next project, `m3m` only asks about agents. In two workspaces? [Choose one for each project](workspaces.md).
+You sign in once on each machine, not for each project. In your next project, `m3m` only asks about agents. In two workspaces? [Choose one for each project](more-workspaces.md).
 
 ## 3. Restart your agent
 

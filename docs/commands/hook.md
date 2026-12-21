@@ -79,7 +79,7 @@ m3m hook read [OPTIONS]
 
 What an agent harness's hook runs when a session starts or compacts.
 
-Reads the event from standard input, pulls a replica first, and prints a line for each that applies: on a branch, the proposals and raises its review holds; on mainline, the unlanded branches no worktree here has checked out; anywhere, even outside a checkout, the open drift and the remote endpoints no read could check; after any other line, a pull that failed. Prints nothing without a store. Under `--harness cursor`, it prints the lines as one JSON line; under another harness, it prints nothing for a Cursor event.
+Reads the event from standard input, pulls a replica first, and prints a line for each that applies: on a branch, the proposals and raises its review holds; on mainline, the unlanded branches no worktree here has checked out; anywhere, even outside a checkout, the open drift and the remote endpoints no read could check; after any other line, a pull that failed. A completed check ends with update instructions when notices are on and the service has a newer release. Prints nothing without a store. Under `--harness cursor`, it prints the lines as one JSON line; under another harness, it prints nothing for a Cursor event.
 
 ```text
 m3m hook session-start [OPTIONS]
