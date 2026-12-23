@@ -23,6 +23,7 @@ m3m [OPTIONS] <COMMAND>
 - [`status`](status.md): Report the standing of the store in four sections, and a fifth on mainline, writing nothing
 - [`review`](review.md): Report what a change asks a reviewer to answer, in counted sections, writing nothing
 - [`show`](show.md): Read one mem: its row, who registered, confirmed, and retired it, the update or land that last changed it, its reason, and where each endpoint stands in the selected snapshot
+- [`view`](view.md): Write one page that shows the workspace's mems, and open it in a browser
 - [`land`](land.md): Promote a branch's states to the global scope, and report each conflict: a state whose base revision is no longer the global revision, or whose global state is retired, stays on the branch, except a retirement that names no successor, written after mainline retired the mem, which leaves it and keeps mainline's retirement. Runs from any checkout; exits 3 on a conflict. A branch with no states lands nothing and succeeds, and a name that is no local or remote-tracking branch and holds no states is refused
 - [`discard`](discard.md): Remove a branch's states, leaving the global state as it is. Runs from any checkout. A branch with no states removes nothing and succeeds, and an unknown name is refused as `land` refuses it
 - [`report`](report.md): Record a problem with `m3m`, a defect or work it cost: what you ran, what `m3m` did, and what you expected, for a reader without your transcript. `m3m report list` prints every entry, and `m3m report export` prints the entries you select for sharing
