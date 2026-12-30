@@ -6,7 +6,7 @@ Report mems where an endpoint changed after the basis or moved.
 
 Four forms, and a bare `m3m drift` is none of them.
 
-`m3m drift <target>...` reports the mems an endpoint of which stands at one of those files — at its stored path, or where it resolved to — or is one of those Linear fields or GitHub bodies, and counts what stands outside them.
+`m3m drift <target>...` reports the mems an endpoint of which stands at one of those files — at its stored path, or where it resolved to — or lies in another of those targets, such as a Linear field, and counts what stands outside them.
 
 `m3m drift <range>` reads one argument whose `..` stands somewhere other than a parent directory as a Git range, and reports the paths that range names, a rename at both of its names. The range selects paths only, and their content is read where every form reads it. On a branch, it also lists `answered on this branch`: the mems on those paths whose branch state an `m3m confirm` or `m3m update` wrote, with the difference each basis took.
 
@@ -14,7 +14,7 @@ Four forms, and a bare `m3m drift` is none of them.
 
 `m3m drift --staged` with no target reports what the change in the index reached, and counts nothing outside it. The commit hook runs it.
 
-Git content is read from the working tree, from the index with `--staged`, or from a commit with `--at`. A Linear field or a GitHub body is read as it is now, whichever Git content is read.
+Git content is read from the working tree, from the index with `--staged`, or from a commit with `--at`. What is outside Git, such as a Linear field, is read as it is now, whichever Git content is read.
 
 ```text
 m3m drift [OPTIONS] [TARGET]...
@@ -22,7 +22,7 @@ m3m drift [OPTIONS] [TARGET]...
 
 ## Arguments
 
-- `[TARGET]...`: Files, Linear fields, or GitHub bodies that a change reached, each whole, in a form that `--help` lists under Selections; or one Git range
+- `[TARGET]...`: Files that a change reached, or content outside Git, such as a Linear field, each whole, in a form that `--help` lists under Selections; or one Git range
 
 ## Options
 
@@ -32,7 +32,7 @@ m3m drift [OPTIONS] [TARGET]...
 - `--at <COMMIT>`: Read Git content at this commit. [default: the working tree]
 - `--max-rows <N|all>`: Rows a list prints before it truncates; `all` prints every row.
 
-  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and every span. JSON is never capped.
+  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and span. JSON is never capped.
 
   [default: 10]
 - `--summary`: Shorten each record to its row, and say what was left out.

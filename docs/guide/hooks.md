@@ -10,6 +10,8 @@ Your agent gets reasons as it works, without asking for them.
 | Clears or compacts its context | The next read shows its reasons again.                               |
 | Pushes a branch                | The mems on it that still need [a review](review.md).                |
 
+When it plans and hasn't opened a file yet, it can find reasons by their words with [`m3m search`](../commands/search.md).
+
 m3m never stops a read, an edit or a push. Your agent decides what to do with what it sees.
 
 ## Check your own commits

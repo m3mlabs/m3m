@@ -1,6 +1,6 @@
 {
   "name": "m3m",
-  "description": "m3m: institutional memory for your agents",
+  "description": "m3m: team memory for AI agents",
   "owner": {
     "name": "m3m"
   },
@@ -8,7 +8,7 @@
     {
       "name": "m3m",
       "source": "./plugins/m3m",
-      "description": "Institutional memory for your agents. What one agent learns is captured at the source, recalled when another touches the work, and kept true as the work changes."
+      "description": "Team memory for AI agents. m3m helps your agents build on what your team has decided, and stops outdated decisions from leading them astray."
     }
   ]
 }

@@ -11,6 +11,7 @@ Add this to `~/.claude/settings.json`:
   "permissions": {
     "allow": [
       "Bash(m3m lookup *)",
+      "Bash(m3m search *)",
       "Bash(m3m status *)",
       "Bash(m3m drift *)",
       "Bash(m3m review *)",
@@ -36,7 +37,7 @@ Codex also runs your agent's commands in a sandbox where `m3m` fails. To let `m3
 ```python
 prefix_rule(
     pattern = ["m3m", [
-        "lookup", "status", "drift", "review",
+        "lookup", "search", "status", "drift", "review",
         "show", "doctor", "link", "confirm",
         "update", "retire", "report", "sync",
     ]],

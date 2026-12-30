@@ -9,6 +9,8 @@ m3m
 
 Answer `y` when it asks whether to use m3m there. Always start your agent in that same folder, not in one below it.
 
+If this machine has several workspaces, run `M3M_WORKSPACE=<name> m3m` instead, and [name it again](workspaces.md#more-than-one) each time you start your agent. The workspace must be private: a public one takes nothing from a folder.
+
 ## Link a cell to a paragraph
 
 Ask your agent to record the reason, or link the two yourself:
@@ -30,6 +32,6 @@ next purge."
 
 m3m compares a formula's text, not its result, so select the cells it reads too.
 
-A folder has no branches, so everyone in your workspace gets a new mem at once. To check the mems there, run `m3m review --all`.
+A mem is a recorded reason. A folder has no branches, so only a [maintainer](roles.md) can record in one, and everyone in your workspace gets a new mem at once. To check the mems there, run `m3m review --all`.
 
 When you share the folder, include its hidden `.m3m-folder` file. Without it, a copy has no mems.

@@ -10,7 +10,7 @@ Report the standing of the store in four sections, and a fifth on mainline, writ
 
 `confirmed with drift` lists the ratified mems whose content has moved since, and names the report that prints where each side stands now and the difference on each side that drifted: `m3m review` over the range, or `m3m drift --all` over what this checkout or folder covers.
 
-`duplicate groups` lists live mems whose sides stand at the same passages, whichever side holds which, one row per group: each side resolves to the same lines of one file, the same node of a JSON file, the same range of a workbook's sheet, or the same paragraphs of a document, or is the same Linear field or GitHub body. A row names each passage's lines where a member anchors them, a sheet range as it is selected, and a document's paragraphs as `¶3-8`. Two groups can name the same files over different passages, so read each reason before retiring a member.
+`duplicate groups` lists live mems whose sides stand at the same passages, whichever side holds which, one row per group: each side resolves to the same lines of one file, the same node of a JSON file, the same range of a sheet, or the same paragraphs of a document, or is the same Linear field or GitHub body. A row names each passage's lines where a member anchors them, a sheet range as it is selected, and a document's paragraphs as `¶3-8`. Two groups can name the same files over different passages, so read each reason before retiring a member.
 
 On mainline, `unlanded branches` follows, whatever the range: each of this repository's branches that holds states nobody landed or discarded.
 
@@ -26,11 +26,11 @@ m3m status [OPTIONS] [RANGE]
 
 ## Options
 
-- `--check`: Exit 3 when the lines of an endpoint in `unsettled endpoints` were not found or could not be placed — broken, missing, ambiguous, or unreadable. An endpoint that resolved at another path is reported and passes: its content is where it was, and `m3m update` settles the address
+- `--check`: Exit 3 when the lines of an endpoint in `unsettled endpoints` were not found or could not be placed — broken, missing, ambiguous, or unreadable — or its text was erased. An endpoint that resolved at another path is reported and passes: its content is where it was, and `m3m update` settles the address
 - `--json`: Render the result as JSON rather than text
 - `--max-rows <N|all>`: Rows a list prints before it truncates; `all` prints every row.
 
-  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and every span. JSON is never capped.
+  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and span. JSON is never capped.
 
   [default: 10]
 - `--summary`: Shorten each record to its row, and say what was left out.

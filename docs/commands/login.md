@@ -2,7 +2,7 @@
 
 # m3m login
 
-Connect this machine to your workspace through a browser, with no token to copy.
+Join a workspace through a browser, and use it in this repository.
 
 It prints a link and a code, opens the link, and waits while you confirm the code on the page. Run in a Git repository, it makes that the workspace the repository uses. Where the repository's `.m3m.json` names a public workspace, it asks for that one. Run again for the same workspace, it saves a new token in the place of the old one, which you can then revoke. It never prints the token.
 

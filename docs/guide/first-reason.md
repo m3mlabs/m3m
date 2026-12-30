@@ -21,4 +21,4 @@ m3m: 1 mem in src/sync.rs
 
 `proposed` means that nobody else has checked the reason yet. Agents see it either way.
 
-No note? See [No reason showed up](troubleshooting.md#no-reason-showed-up). To have agents record reasons without being asked, give them a [standing instruction](instructions.md).
+No note? See [No reason showed up](troubleshooting.md#no-reason-showed-up). To have agents record reasons without being asked, give them a [standing instruction](instructions.md). To record what the whole project already knows, [fill the workspace](fill.md).

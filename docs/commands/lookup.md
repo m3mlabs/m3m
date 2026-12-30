@@ -16,11 +16,11 @@ m3m lookup [OPTIONS] <SELECTION>
 
 ## Options
 
-- `--at <COMMIT>`: Read Git content at this commit. A Linear field or a GitHub body is read as it is now. [default: the working tree]
+- `--at <COMMIT>`: Read Git content at this commit. What is outside Git, such as a Linear field, is read as it is now. [default: the working tree]
 - `--json`: Render the result as JSON rather than text
 - `--max-rows <N|all>`: Rows a list prints before it truncates; `all` prints every row.
 
-  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and every span. JSON is never capped.
+  Mem rows one group of a text report prints before it truncates, spans one `lookup` prints, entries an `answered on this branch` section prints, rows one `status` or `review` section prints, a `review` reference to an earlier record included, and paths a `review` header lists. `all` prints every row and span. JSON is never capped.
 
   [default: 10]
 - `--summary`: Shorten each record to its row, and say what was left out.

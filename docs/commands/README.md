@@ -2,7 +2,9 @@
 
 # m3m
 
-m3m mems
+Keep the reasons behind your work, and show each one to the next agent that reads the lines it is about.
+
+Run `m3m` yourself, in a project, to set up this machine and the project. Your agent runs the rest. For questions about m3m, see https://m3mlabs.com/llms.txt.
 
 ```text
 m3m [OPTIONS] <COMMAND>
@@ -11,10 +13,11 @@ m3m [OPTIONS] <COMMAND>
 ## Commands
 
 - [`mcp`](mcp.md): Serve mem tools over MCP on standard input and output
-- [`init`](init.md): Bind this clone to the workspace NAME, make a store a replica of the log of the token's workspace on the shared service at URL, or mark this folder
-- [`login`](login.md): Connect this machine to your workspace through a browser, with no token to copy
+- [`init`](init.md): Name the workspace this clone uses, join one with a token, or mark a folder
+- [`login`](login.md): Join a workspace through a browser, and use it in this repository
 - [`sync`](sync.md): Ask the outcome of this replica's writes that await one, then pull its log from the shared service, and print the position it reached
 - [`lookup`](lookup.md): Return mems whose span lies in a selection: a file, a Linear field or its `https://linear.app/` link, a GitHub body or its `https://github.com/` link, or a range of the lines of one of them
+- [`search`](search.md): Find mems by the words of their reasons and of their files' paths, the best match first
 - [`link`](link.md): Register a mem on one selection or more, up to eight
 - [`update`](update.md): Advance or restate a mem, and settle a moved endpoint's path. Never sets `confirmed`: a confirmed mem whose assertion this changes returns to `proposed`
 - [`confirm`](confirm.md): Ratify a mem as stated and set its tier to `confirmed`
@@ -30,7 +33,7 @@ m3m [OPTIONS] <COMMAND>
 - [`usage`](usage.md): Read the usage records: one per `m3m` invocation, with what ran, how it ended, how long it took, and what recorded it. Changes no mem
 - [`hook`](hook.md): Install the commit hook in this repository, and run the hooks that ship inside `m3m`. Changes no mem
 - [`doctor`](doctor.md): Check that this `m3m` works in this repository: the `m3m` on `PATH`, Git, the commit hook, the plugin in Claude Code, Codex, and Cursor, the Linear key, the GitHub token, and the workspace. Writes nothing, and exits 3 when a check fails. In a marked folder, skips Git and the commit hook
-- [`setup`](setup.md): Set up one or more harnesses for this repository or marked folder
+- [`setup`](setup.md): Connect agents to this repository or marked folder
 
 ## Options
 

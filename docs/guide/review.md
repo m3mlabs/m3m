@@ -14,7 +14,7 @@ m3m review origin/main...HEAD
 
 Have a second agent check them, in a new session that hasn't seen the author's reasoning:
 
-> Run `m3m review origin/main...HEAD --max-rows all`. For each mem, read every selection it names. Confirm the reason if they support all of it. If they don't, tell me what's wrong.
+> Run `m3m review origin/main...HEAD --max-rows all`. For each mem, read every selection it names, then search beyond them for what the reason leaves out. Confirm the mem if the whole reason holds and leaves out nothing its reader would miss. If not, tell me what's wrong.
 
 A confirmed mem shows as `confirmed` instead of `proposed`. To settle one that may be stale, [keep, restate or retire it](stale.md).
 

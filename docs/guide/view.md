@@ -8,6 +8,8 @@ m3m view
 
 Your files stand around a ring, grouped by source and by folder. A source is a repository, a Linear team or a marked folder. Each line is a mem, between the files it ties together.
 
+<!-- figure: view-demo -->
+
 Use the page to:
 
 - **See what a file or folder rests on.** Choose it to see its mems, and what it works with most.

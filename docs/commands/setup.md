@@ -2,7 +2,7 @@
 
 # m3m setup
 
-Set up one or more harnesses for this repository or marked folder.
+Connect agents to this repository or marked folder.
 
 With terminal stdin and stderr, choose harnesses from a checklist on stderr. Use --harness to select them without a terminal. JSON output stays on stdout. Checks all selected harnesses and the released plugin before applying settings. Runs directly without confirmation, then reports remaining steps and doctor checks.
 
